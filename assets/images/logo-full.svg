@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+<rect width="600" height="420" fill="#FEFEFE"/>
+<g transform="translate(200 10) scale(1)">
+<path d="M8 178 C60 200 150 188 196 128 C150 176 70 192 8 178Z" fill="#F4777C"/>
+<path d="M12 168 C62 186 150 168 192 112 C150 162 74 180 12 168Z" fill="#FFFF00"/>
+<path d="M18 156 C64 170 146 150 186 98 C150 146 78 168 18 156Z" fill="#135129"/>
+<path d="M30 14 H112 C154 14 180 38 180 72 C180 106 154 130 112 130 H82 V152 H30 Z" fill="#135129"/>
+<g fill="#FEFEFE"><path d="M100 76 L126 52 L152 76 Z"/><rect x="106" y="76" width="40" height="34"/></g>
+<g fill="#135129"><rect x="118" y="84" width="7" height="7"/><rect x="127" y="84" width="7" height="7"/><rect x="118" y="93" width="7" height="7"/><rect x="127" y="93" width="7" height="7"/></g>
+</g>
+<text x="300" y="300" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="78" font-weight="500" fill="#135129" letter-spacing="-2">Propnesta</text>
+<text x="494" y="246" font-family="Arial,sans-serif" font-size="20" font-weight="400" fill="#135129">®</text>
+<line x1="80" y1="352" x2="140" y2="352" stroke="#ED1B24" stroke-width="2.5"/>
+<text x="300" y="358" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="20" fill="#135129" letter-spacing="7">ROOTS OF TRUST</text>
+<line x1="460" y1="352" x2="520" y2="352" stroke="#ED1B24" stroke-width="2.5"/>
+</svg>
