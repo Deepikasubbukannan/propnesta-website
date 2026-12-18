@@ -69,10 +69,12 @@ h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px}
 
 /* ============ HERO ============ */
 .hero{position:relative;padding:calc(var(--header-h) + 50px) 0 130px;background:linear-gradient(180deg,#e6f3fb 0%,#f4faf2 55%,var(--white) 100%);overflow:hidden}
+.leaf-deco{position:absolute;color:#4a9a3a;font-size:7rem;opacity:.5}
+.leaf-left{left:-30px;top:120px;transform:rotate(-30deg)}
 .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;align-items:center;min-height:480px}
 .yellow-line{display:block;width:90px;height:5px;background:var(--yellow);border-radius:4px;margin-bottom:26px}
 .hero h1{font-size:clamp(2.3rem,4.6vw,3.8rem);font-weight:800;margin-bottom:20px;color:var(--green)}
-.hero h1 .green-highlight{color:var(--green);-webkit-text-stroke:1px var(--yellow);paint-order:stroke fill}
+.hero h1 .plots-highlight{color:var(--green)}
 .hero h1 em{font-style:normal;color:var(--red);white-space:nowrap}
 .hero p{font-size:1.2rem;font-weight:500;color:var(--green);max-width:360px;margin-bottom:30px}
 .hero-visual{position:relative}
